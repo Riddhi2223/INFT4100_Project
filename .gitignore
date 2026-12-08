@@ -7,3 +7,5 @@ models/
 api/
 loadtest/
 .env
+# MLflow generated tracking data
+mlruns/
