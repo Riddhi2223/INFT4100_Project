@@ -1,0 +1,15 @@
+{
+  "app_path": "C:\\Users\\patel\\Downloads\\INFT4100_Project\\api\\app.py",
+  "dockerfile_path": "C:\\Users\\patel\\Downloads\\INFT4100_Project\\api\\Dockerfile",
+  "model_features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest"
+  ],
+  "deployment_target": "AWS App Runner",
+  "compose_file": "C:\\Users\\patel\\Downloads\\INFT4100_Project\\api\\docker-compose.yml",
+  "k8s_manifest_file": "C:\\Users\\patel\\Downloads\\INFT4100_Project\\api\\k8s-deployment.yaml",
+  "teardown_confirmed": true
+}
